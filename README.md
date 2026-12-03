@@ -1,5 +1,5 @@
 # Victor-Gabrie09
-# E aí? Eu sou o Victor Gabriel 👋
+# E aí? Eu sou o Victor Gabriel 
 
 <div align="center">
 
